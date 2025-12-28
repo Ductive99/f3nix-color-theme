@@ -1,0 +1,21 @@
+{
+  "name": "f3nix",
+  "displayName": "f3nix",
+  "description": "f3nix color theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "f3nix",
+        "uiTheme": "vs",
+        "path": "./themes/f3nix-color-theme.json"
+      }
+    ]
+  }
+}
